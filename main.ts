@@ -9,7 +9,7 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 const entry =
   'Use a 1:1 flour-to-buttermilk ratio: 1 cup flour, 1 cup buttermilk, ' +
   '1 egg, 1 tsp baking soda; rest 10 min, cook on medium-hot pan, ' +
-  'flip when bubbles pop — trick: fold in a whipped egg white last.';
+  'flip when bubbles pop — trick: fold in one whipped egg white last.';
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', entry, 'utf8');
